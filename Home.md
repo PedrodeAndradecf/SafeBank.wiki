@@ -1,3 +1,7 @@
+Leonardo Rodrigues - 32338880
+Guilherme Augusto - 32368089
+Matheus Ricardo - 32355076
+Pedro Andrade -32307721
 
 SafeBank: Proteção contra Ataques a Contas Bancárias em Dispositivos Roubados
 Introdução
