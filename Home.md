@@ -1,4 +1,4 @@
-Leonardo Rodrigues - 32338880
+[https://res.cloudinary.com/dvnearckj/image/upload/v1692580596/SafeBankImg_lrkelo.jpg](SafeBankINfoGraphic.)Leonardo Rodrigues - 32338880
 Guilherme Augusto - 32368089
 Matheus Ricardo - 32355076
 Pedro Andrade -32307721
