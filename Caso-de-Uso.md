@@ -80,7 +80,4 @@ o sistema SafeBank. Os requisitos específicos do sistema irão variar, dependen
 das necessidades das instituições financeiras.
 
 
-
-
-
-https://res.cloudinary.com/dvnearckj/image/upload/v1694227674/caso_qpdrup.jpg
+![](https://res.cloudinary.com/dvnearckj/image/upload/v1694227674/caso_qpdrup.jpg)
