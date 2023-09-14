@@ -80,6 +80,7 @@
 * * das necessidades das instituições financeiras.
 
 
-![SistemaSafeBank](https://github.com/PedrodeAndradecf/SafeBank/assets/59239397/ba10a3e8-3c72-4726-ae73-d0e78c399d35)
+![WhatsApp Image 2023-09-14 at 8 05 15 PM](https://github.com/PedrodeAndradecf/SafeBank/assets/59239397/0456fb32-ece4-4157-a781-ba0207de4f7d)
+
 
 ![especificaoCasoDeUso](https://github.com/PedrodeAndradecf/SafeBank/assets/59239397/2d1757ec-8352-4964-ac77-df04546c2a24)
