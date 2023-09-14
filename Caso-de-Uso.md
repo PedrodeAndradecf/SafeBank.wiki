@@ -80,4 +80,6 @@
 * * das necessidades das instituições financeiras.
 
 
-![](https://res.cloudinary.com/dvnearckj/image/upload/v1694227674/caso_qpdrup.jpg)
+![SistemaSafeBank](https://github.com/PedrodeAndradecf/SafeBank/assets/59239397/ba10a3e8-3c72-4726-ae73-d0e78c399d35)
+
+![especificaoCasoDeUso](https://github.com/PedrodeAndradecf/SafeBank/assets/59239397/2d1757ec-8352-4964-ac77-df04546c2a24)
