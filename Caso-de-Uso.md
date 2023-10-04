@@ -79,7 +79,7 @@
 * * o sistema SafeBank. Os requisitos específicos do sistema irão variar, dependendo
 * * das necessidades das instituições financeiras.
 
-
+Arquivo Descrição de uso:
 [Pasta.xlsx](https://github.com/PedrodeAndradecf/SafeBank/files/12807569/Pasta.xlsx)
 
 [casoSafebank.pdf](https://github.com/PedrodeAndradecf/SafeBank/files/12807570/casoSafebank.pdf)
