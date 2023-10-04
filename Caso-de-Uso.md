@@ -80,7 +80,6 @@
 * * das necessidades das instituições financeiras.
 
 
-![WhatsApp Image 2023-09-14 at 8 05 15 PM](https://github.com/PedrodeAndradecf/SafeBank/assets/59239397/0456fb32-ece4-4157-a781-ba0207de4f7d)
+[Pasta.xlsx](https://github.com/PedrodeAndradecf/SafeBank/files/12807569/Pasta.xlsx)
 
-
-![especificaoCasoDeUso](https://github.com/PedrodeAndradecf/SafeBank/assets/59239397/2d1757ec-8352-4964-ac77-df04546c2a24)
+[casoSafebank.pdf](https://github.com/PedrodeAndradecf/SafeBank/files/12807570/casoSafebank.pdf)
