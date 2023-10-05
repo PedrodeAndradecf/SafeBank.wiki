@@ -82,6 +82,5 @@
 Arquivo Descrição de uso:
 [Pasta.xlsx](https://github.com/PedrodeAndradecf/SafeBank/files/12807569/Pasta.xlsx)
 
-[casoSafebank.pdf](https://github.com/PedrodeAndradecf/SafeBank/files/12807570/casoSafebank.pdf)
+![ProjetoDiagrama](https://github.com/PedrodeAndradecf/SafeBank/assets/59239397/f27951ec-fd0a-432a-9cde-fe3e1e7a527d)
 
-![WhatsApp Image 2023-10-04 at 4 53 30 PM](https://github.com/PedrodeAndradecf/SafeBank/assets/59239397/69eb536e-53dd-42c9-9448-77ec9570297a)
